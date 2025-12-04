@@ -1,0 +1,149 @@
+/* Palet Warna: Dark Grey/Black (#1A1A1A), Neon Green/Lime (#39FF14), Light Grey (#E0E0E0) */
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #1A1A1A; /* Latar belakang gelap */
+    color: #E0E0E0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.container {
+    background-color: #242424;
+    padding: 40px 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 30px rgba(57, 255, 20, 0.4); /* Glow Hijau Neon */
+    max-width: 500px;
+    width: 90%;
+    border: 1px solid #39FF14; /* Border tipis neon */
+}
+
+h1 {
+    color: #39FF14;
+    font-size: 2em;
+    margin-bottom: 5px;
+    text-shadow: 0 0 8px #39FF14;
+}
+
+.subtitle {
+    margin-bottom: 30px;
+    color: #B0B0B0;
+}
+
+/* Input dan Select Neon */
+.input-group {
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: #39FF14;
+    font-weight: bold;
+}
+
+.neon-input {
+    width: 100%;
+    padding: 12px;
+    border: 2px solid #39FF14;
+    border-radius: 8px;
+    background-color: #1A1A1A;
+    color: #E0E0E0;
+    font-size: 1em;
+    outline: none;
+    transition: box-shadow 0.3s;
+}
+
+.neon-input:focus {
+    box-shadow: 0 0 10px #39FF14;
+}
+
+/* Tombol Generate */
+.neon-btn {
+    background-color: #39FF14;
+    color: #1A1A1A;
+    border: none;
+    padding: 12px 25px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s;
+    box-shadow: 0 0 5px #39FF14;
+    margin-bottom: 30px;
+}
+
+.neon-btn:hover {
+    background-color: #5eff40;
+    box-shadow: 0 0 15px #39FF14;
+    transform: translateY(-2px);
+}
+
+/* Area Hasil */
+.result-box {
+    background-color: #333333;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px dashed #39FF14;
+}
+
+.result-box h2 {
+    font-size: 1.2em;
+    color: #E0E0E0;
+    margin-top: 0;
+}
+
+.name-card {
+    background-color: #1A1A1A;
+    color: #39FF14;
+    font-size: 1.5em;
+    font-weight: 700;
+    padding: 15px 10px;
+    margin: 15px 0;
+    border-radius: 5px;
+    border: 1px solid #39FF14;
+    text-shadow: 0 0 4px rgba(57, 255, 20, 0.7);
+    min-height: 25px;
+    transition: background-color 0.3s;
+}
+
+/* Tombol Copy */
+.copy-btn {
+    background-color: #5e5e5e;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.copy-btn:hover:not(:disabled) {
+    background-color: #39FF14;
+    color: #1A1A1A;
+}
+
+.copy-btn:disabled {
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+
+/* Responsifitas */
+@media (max-width: 600px) {
+    .container {
+        padding: 25px 15px;
+        margin: 20px 10px;
+    }
+    h1 {
+        font-size: 1.7em;
+    }
+    .name-card {
+        font-size: 1.3em;
+    }
+}

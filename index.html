@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generator Nama Band Unik 🎸</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Generator Nama Band 🤘</h1>
+        <p class="subtitle">Temukan nama band yang unik dan mencerminkan genre musik Anda!</p>
+
+        <div class="input-group">
+            <label for="category-select">Pilih Genre Musik Anda:</label>
+            <select id="category-select" class="neon-input">
+                <option value="rock">Rock / Alternative</option>
+                <option value="pop">Pop / Indie Pop</option>
+                <option value="metal">Metal / Hardcore</option>
+                <option value="electronic">Electronic / Synthwave</option>
+                <option value="hiphop">Hip Hop / R&B</option>
+            </select>
+        </div>
+
+        <button id="generate-btn" class="neon-btn">
+            Buat Nama Band! <i class="fas fa-microphone"></i>
+        </button>
+
+        <div class="result-box">
+            <h2>Nama Band Pilihan:</h2>
+            <div id="name-display" class="name-card">
+                Pilih genre dan klik 'Buat Nama Band!'
+            </div>
+            <button id="copy-btn" class="copy-btn" disabled>
+                <i class="fas fa-copy"></i> Salin Nama
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
